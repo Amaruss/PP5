@@ -1,57 +1,57 @@
 # PP5
 
-## Goal
+## Ziel
 
-In this exercise you will:
+In dieser Übung werden Sie:
 
-* Use Git **locally** on your own machine: create branches, make commits, and merge them back.
-* Set up and interact with a **bare** Git repository on an SSH‐accessible server (e.g. **vorlesungsserver**, or any machine you have SSH access to).
-* Push and pull to/from **GitHub** and the **THGA GitLab** server.
-* Practice **forking** an existing repo, making changes, and submitting a **Pull Request** (on GitHub) or **Merge Request** (on GitLab).
+* Git Wenden **Lokal** auf Ihrem eigenen Computer: Erste Sie Zweige, für Sie Commits durch und für Sie sie wieder zusammen.
+* Einrichten und interagieren mit einem **Nackt** Git-Repository auf einem SSH‐Zugänglichen Server (zB **vorlesungsserver**, oder jede Maschine, auf die Sie SSH-Zugriff haben).
+* Felsen und ziehen zu/von **GitHub** und sterben **THGA GitLab** Server.
+* Üben **Gabelung** Ein verstehenes Repo, Anderungen vorkommen und ein einreichen **Pull-Anfrage** (auf GitHub) Oder **Zusammenfördungsordnung** (auf GitLab).
 
-**Important:** Start a stopwatch when you begin and work uninterruptedly for **90 minutes**. Once time is up, stop immediately and document exactly where you had to pause.
+**Wichtig:** Beginnen Sie eine Stoppuhr, wenn Sie beginnen, und arbeiten Sie unterbieten für **90 Minuten**. Sobald die Zeit aufatmen ist, halten Sie sofort an und dokumentieren Sie genau, wo Sie inhalten mussten.
 
 ---
 
 ## Workflow
 
-1. **Fork** this repository
-2. **Modify & commit** your solution
-3. **Submit your link for Review**
+1. **Gabel** Dieses-Repository
+2. **Andern und Festschriften** Ihre Lösung
+3. **Senden Sie Ihren Link zur Übervorbereitung**
 
 ---
 
-## Prerequisites
+## Voraussetzungen
 
-* Several starter repos are available here:
+* Hier stehen mehrere Starter-Repos zur Verpackung:
   [https://github.com/orgs/STEMgraph/repositories?q=Git%3A](https://github.com/orgs/STEMgraph/repositories?q=Git%3A)
-* Ensure you have **SSH access** to a remote server (e.g., “vorlesungsserver”).
-* Throughout, consult Git’s built-in man-pages (`git help <command>`) for explanations and options.
+* Stellen Sie sicher, dass Sie dies getan haben **SSH-Zugriff** zu einem Remote-Server (z. B. “vorlesungsserver”).
+* Konsultieren Sie durchgehen die integrierten Manpages von Git (`Git-Hilfe <Befehl>`) für Erlängungen und Optionen.
 
 ---
 
-## Tasks
+## Aufgaben
 
-### Task 1: Local Git – Branching & Merging
+### Aufgabe 1: Lokale Git – Bindung und Zusammenarbeit
 
-1. Create a new directory in your home directory and initialize a repository in it. 
-2. In one of your cloned repos, initialize a new branch called `feature-1`.
-3. On `feature-1`, create a file `feature.txt` containing a short description of what you’re doing.
-4. Commit your changes, then switch back to `master` (or `main`), and merge `feature-1` into your `master`.
-5. Resolve any merge conflicts (if they arise) by hand, then commit the merge. 
+1. Erste Stellen Sie ein neues Verzeichnis im Ihrem Home-Verzeichnis und initialisieren Sie das ein Repository. 
+2. Initialisieren Sie in einem Ihrer historischen Repos einen neuen Zweignamen `Merkmal-1`.
+3. Ein `Merkmal-1`, Datei Erstellen `feature.txt` Enthält eine kurze Beschreibung dessen, war Sie tun.
+4. Übernehmen Sie Ihre Anderungen und Wahlen Sie dann zurück zu `Meister` (oder `haupt`) und Zusammenführungen `Merkmal-1` in deine `Meister`.
+5. Lösen Sie alle Zusammenführungskonzepte (fält sie verlassen) manuell und für Sie dann die Zusammenführung durch. 
 
-**Your Commands & Output**
+**Ihr Befehle und Ausgabe**
 
 ```bash
-# Paste here the sequence of git commands you ran
-# and the relevant terminal output (e.g., branch listing, merge messages)
+# Für Sie hier die Sequenz der von Ihnen ausgeführten Git-Befehle ein
+# und die entsprechende Terminalausgabe (z. B. Filialliste, Zusammenführungsnachrichten)
 ```
 
 ---
 
-### Task 2: Bare Repository on an SSH Server
+### Aufgabe 2: Bare Repository auf einem SSH-Server
 
-1. On your SSH server (e.g., “vorlesungsserver”), create a **bare** repo at `~/repos/myproject.git`:
+1. Erste Sie auf Ihrem SSH-Server (z. B. “vorlesungsserver”) eine **Nackt** Repo unter `~/repos/meinProjekt.git`:
 
    ```bash
    ssh youruser@vorlesungsserver \
